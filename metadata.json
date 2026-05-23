@@ -1,0 +1,6 @@
+{
+  "name": "Hire It Manpower Services",
+  "description": "Professional home cleaning, maid, nursing, and babysitting services in Bengaluru. Verified, trained, and trustworthy service with eco-friendly products and 24/7 support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
